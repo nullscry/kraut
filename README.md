@@ -15,13 +15,15 @@ pip install kraut
 
 ```python
 from kraut import write_compressed, read_compressed
-my_huge_data_object = {...}
 
-write_compressed("save/myobj.pkl.bz2", my_huge_data_object):
+my_huge_data_object = {"nodes": list(range(1_000_000))}
 
-...
+# Missing parent directories are created automatically
+write_compressed("save/myobj.pkl.bz2", my_huge_data_object)
 
-my_restored_object =  read_compressed("save/myobj.pkl.bz2"):
-
-assertEqual(my_huge_data_object, my_restored_object)
+my_restored_object = read_compressed("save/myobj.pkl.bz2")
+assert my_restored_object == my_huge_data_object
 ```
+
+> **Warning:** like `pickle` itself, `read_compressed` can execute arbitrary code
+> while loading. Only read files you created or otherwise trust.
