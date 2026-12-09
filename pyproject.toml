@@ -7,8 +7,24 @@ name = "kraut"
 authors = [{name = "nullscry", email = "nullscry@nullscry.com"}]
 readme = "README.md"
 license = {file = "LICENSE"}
-classifiers = ["License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)"]
+requires-python = ">=3.10"
+keywords = ["pickle", "bz2", "compression", "serialization"]
+classifiers = [
+    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: System :: Archiving :: Compression",
+    "Topic :: Software Development :: Libraries",
+]
 dynamic = ["version", "description"]
 
 [project.urls]
-Home = "https://github.com/nullscry/kraut"
+Homepage = "https://github.com/nullscry/kraut"
+Source = "https://github.com/nullscry/kraut"
+Issues = "https://github.com/nullscry/kraut/issues"
