@@ -39,3 +39,7 @@ uv run pytest
 uv run ruff check
 uv run ruff format
 ```
+
+## License
+
+[MIT](LICENSE)
