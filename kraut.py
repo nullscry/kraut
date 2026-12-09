@@ -1,6 +1,6 @@
 """Compressed Pickler: kraut"""
 
-__version__ = "0.2"
+__version__ = "0.2.1"
 
 import bz2
 import os
