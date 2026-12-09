@@ -8,6 +8,8 @@
 ## Installation
 
 ```sh
+uv add kraut
+# or
 pip install kraut
 ```
 
@@ -27,3 +29,13 @@ assert my_restored_object == my_huge_data_object
 
 > **Warning:** like `pickle` itself, `read_compressed` can execute arbitrary code
 > while loading. Only read files you created or otherwise trust.
+
+## Development
+
+Uses [uv](https://docs.astral.sh/uv/) and [ruff](https://docs.astral.sh/ruff/):
+
+```sh
+uv run pytest
+uv run ruff check
+uv run ruff format
+```
